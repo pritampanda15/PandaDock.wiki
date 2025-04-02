@@ -191,3 +191,90 @@ python -m pandadock -p target_protein.pdb -l ligand.mol -a genetic --iterations 
 # Multiple binding mode discovery
 python -m pandadock -p target_protein.pdb -l ligand.mol -a genetic --iterations 250 --population-size 100 --exhaustiveness 10 --cluster-poses --discover-modes --n-modes 5 --reference known_ligand.mol --output binding_analysis
 ```
+### More commands
+```bash
+# Cluster poses by RMSD
+python -m pandadock -p protein.pdb -l ligand.mol --cluster-poses --rmsd-cutoff 2.5
+
+# Analyze protein-ligand interactions
+python -m pandadock -p protein.pdb -l ligand.mol --analyze-interactions
+
+# Perform binding mode classification
+python -m pandadock -p protein.pdb -l ligand.mol --classify-modes --discover-modes --n-modes 3
+
+# Energy decomposition analysis
+python -m pandadock -p protein.pdb -l ligand.mol --energy-decomposition --per-residue-energy
+
+# Generate comprehensive analysis report
+python -m pandadock -p protein.pdb -l ligand.mol --generate-analysis-report --analysis-report-format html
+
+# Basic docking with genetic algorithm
+python -m pandadock -p protein.pdb -l ligand.mol
+
+# Specify output directory
+python -m pandadock -p protein.pdb -l ligand.mol -o my_results
+
+# Specify binding site coordinates and radius
+python -m pandadock -p protein.pdb -l ligand.mol -s 10.5 15.2 20.0 -r 12.0
+
+# Auto-detect binding pockets
+python -m pandadock -p protein.pdb -l ligand.mol --detect-pockets
+
+# Run in fast mode with fewer iterations
+python -m pandadock -p protein.pdb -l ligand.mol --fast-mode -i 200
+
+# Hybrid search (genetic algorithm + gradient-based optimization)
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search hybrid
+
+# Gradient-based search with custom parameters
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search gradient --gradient-step 0.05 --convergence-threshold 0.005
+
+# Replica exchange Monte Carlo
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search replica-exchange --n-replicas 6 --replica-temperatures 300 400 500 600 700 800
+
+# Machine learning guided search
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search ml-guided --surrogate-model rf --exploitation-factor 0.7
+
+# Fragment-based docking
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search fragment-based --fragment-min-size 4 --growth-steps 4
+
+# Cluster poses by RMSD
+python -m pandadock -p protein.pdb -l ligand.mol --cluster-poses --rmsd-cutoff 2.5
+
+# Analyze protein-ligand interactions
+python -m pandadock -p protein.pdb -l ligand.mol --analyze-interactions
+
+# Perform binding mode classification
+python -m pandadock -p protein.pdb -l ligand.mol --classify-modes --discover-modes --n-modes 3
+
+# Energy decomposition analysis
+python -m pandadock -p protein.pdb -l ligand.mol --energy-decomposition --per-residue-energy
+
+# Generate comprehensive analysis report
+python -m pandadock -p protein.pdb -l ligand.mol --generate-analysis-report --analysis-report-format html
+
+# Enhanced docking with clustering and reporting
+python -m pandadock -p protein.pdb -l ligand.mol --enhanced --cluster-poses --generate-analysis-report
+
+# Advanced search with hardware acceleration
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search hybrid --use-gpu --ga-iterations 100 --lbfgs-iterations 50
+
+# Reference-guided docking with energy analysis
+python -m pandadock -p protein.pdb -l ligand.mol --reference reference.mol --energy-decomposition
+
+# Flexible residue docking with interaction analysis
+python -m pandadock -p protein.pdb -l ligand.mol --flex-residues A_42 A_86 B_23 --analyze-interactions
+
+# Comprehensive advanced analysis workflow
+python -m pandadock -p protein.pdb -l ligand.mol --advanced-search hybrid --enhanced-scoring --cluster-poses --energy-decomposition --analyze-interactions --generate-analysis-report
+
+# Use physics-based scoring function
+python -m pandadock -p protein.pdb -l ligand.mol --physics-based
+
+# MMFF minimization
+python -m pandadock -p protein.pdb -l ligand.mol --mmff-minimization
+
+# Monte Carlo simulation
+python -m pandadock -p protein.pdb -l ligand.mol --monte-carlo --mc-steps 2000 --temperature 310.0
+
+```
