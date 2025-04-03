@@ -303,13 +303,12 @@ Here’s how the scoring works:
    - This extends the composite scoring by adding additional interaction terms such as electrostatics, desolvation effects, hydrophobic interactions, and entropy.
    - The weighted sum of all these terms is used to calculate the final score, making it more nuanced and accounting for a wider range of molecular interactions.
 
-### **Why is the energy range from -100 to -133?**
    The negative energy range suggests that the scoring function is based on energy calculations, where lower (more negative) scores represent better binding affinity. This is a typical convention in molecular docking simulations, where the goal is to minimize the energy of the system. 
 
    - **Negative values**: Indicate favorable interactions, where the system is in a lower-energy state (more stable).
    - **Positive values**: Would represent unfavorable interactions or worse fits between the ligand and the protein.
 
-   The range of values, such as -100 to -133, could stem from the specific parameters and weights in the scoring functions. For example, the large weight assigned to the clash term (10) means that severe steric clashes can lead to a very large penalty. Similarly, the interaction terms like electrostatics or hydrophobicity might be adding significant contributions to the total score.
+   If the range of values, e.g.,  -60, -133, could stem from the specific parameters and weights in the scoring functions. For example, the large weight assigned to the clash term (10) means that severe steric clashes can lead to a very large penalty. Similarly, the interaction terms like electrostatics or hydrophobicity might be adding significant contributions to the total score.
 
    These values are typical of docking simulations where a ligand’s binding score is calculated, and the goal is to find the lowest energy configuration (usually represented as a negative score) since that would indicate the most stable binding pose.
 
