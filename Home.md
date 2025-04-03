@@ -1,4 +1,4 @@
-Welcome to the PandaDock wiki!
+
 
 # PandaDock: Python Molecular Docking Tool
 
