@@ -1,7 +1,3 @@
-Here's a **WikiHow**-style article explaining how the GPU-accelerated scoring function works in PandaDock:
-
----
-
 # **How the GPU-Accelerated Scoring Function Works in PandaDock**  
 
 ## **Introduction**  
