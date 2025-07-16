@@ -1,7 +1,7 @@
 # PandaDock Algorithms Wiki
 
 **A Comprehensive Guide to PandaDock's Core Algorithms and Implementation Details**
-
+#### Please visit https://pandadock.readthedocs.io/en/latest/ for more information.
 ---
 
 ## Table of Contents
