@@ -1,6 +1,6 @@
 # Welcome to PandaDock Wiki
 
-> **Note**: For comprehensive documentation, please visit **[PandaDock Read the Docs](https://pandadock.readthedocs.io/)**
+> **Note**: For comprehensive documentation, please visit **[PandaDock Read the Docs](https://pandadock.readthedocs.io/en/latest-v3.0/)**
 
 This wiki provides quick-access guides and community resources for PandaDock users.
 
