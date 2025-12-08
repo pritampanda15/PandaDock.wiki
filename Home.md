@@ -47,7 +47,6 @@ This wiki provides quick-access guides and community resources for PandaDock use
 
 - **[[FAQ]]** - Frequently asked questions
 - **[[Troubleshooting]]** - Common issues and solutions
-- **[[Examples]]** - Real-world usage examples
 - **[[Performance Tips]]** - Optimize your docking runs
 
 ---
